@@ -1,0 +1,17 @@
+.tooltip {
+  // Popper initially mounts the overlay before calculating its coordinates.
+  // Keeping it fixed from the first frame prevents transient body overflow.
+  position: fixed !important;
+
+  .tooltip-inner {
+    border: 1px solid rgba(255, 255, 255, .28);
+    box-shadow: 0 .3rem .8rem rgba(0, 0, 0, .28);
+    font-size: .75rem;
+    font-weight: 500;
+    outline: 1px solid rgba(0, 0, 0, .18);
+  }
+
+  .tooltip-arrow {
+    filter: drop-shadow(0 1px 0 rgba(255, 255, 255, .28));
+  }
+}

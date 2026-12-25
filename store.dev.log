@@ -1,0 +1,15 @@
+
+> de-la-sur-store@0.1.0 dev
+> vite --port 5174 --host 127.0.0.1 --port 5173
+
+
+  VITE v7.3.6  ready in 287 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+3:49:11 AM [vite] (client) hmr update /src/components/ComplaintsBook.tsx
+5:20:01 AM [vite] (client) hmr update /src/App.tsx, /src/components/CheckoutModal.tsx, /src/components/CartDrawer.tsx, /src/components/ComplaintsBook.tsx
+5:20:01 AM [vite] (client) hmr update /src/ProductDetail.tsx
+5:20:02 AM [vite] (client) hmr update /src/components/CartDrawer.tsx
+5:20:13 AM [vite] (client) hmr update /src/App.tsx
+9:30:43 PM [vite] vite.config.ts changed, restarting server...
+9:30:43 PM [vite] server restarted.

@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/DeLaSur.Api/DeLaSur.Api.csproj" />
+    <Project Path="src/DeLaSur.Application/DeLaSur.Application.csproj" />
+    <Project Path="src/DeLaSur.Domain/DeLaSur.Domain.csproj" />
+    <Project Path="src/DeLaSur.Infrastructure/DeLaSur.Infrastructure.csproj" />
+    <Project Path="src/DeLaSur.SharedKernel/DeLaSur.SharedKernel.csproj" Id="2e0f975a-6120-4228-9299-0f1a7510859e" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DeLaSur.Api.IntegrationTests/DeLaSur.Api.IntegrationTests.csproj" />
+    <Project Path="tests/DeLaSur.Application.Tests/DeLaSur.Application.Tests.csproj" />
+    <Project Path="tests/DeLaSur.Domain.Tests/DeLaSur.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

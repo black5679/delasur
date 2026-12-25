@@ -1,0 +1,148 @@
+﻿using DeLaSur.Application.Abstractions.Messaging;
+using DeLaSur.SharedKernel;
+using Microsoft.Extensions.Logging;
+using Serilog.Context;
+
+namespace DeLaSur.Application.Abstractions.Behaviors;
+
+internal static class LoggingDecorator
+{
+    #region Log Messages
+
+    private static readonly Action<ILogger, string, Exception?> _processingCommand =
+        LoggerMessage.Define<string>(
+            LogLevel.Information,
+            new EventId(1000, "ProcessingCommand"),
+            "Processing command {Command}");
+
+    private static readonly Action<ILogger, string, Exception?> _completedCommand =
+        LoggerMessage.Define<string>(
+            LogLevel.Information,
+            new EventId(1001, "CompletedCommand"),
+            "Completed command {Command}");
+
+    private static readonly Action<ILogger, string, Exception?> _completedCommandWithError =
+        LoggerMessage.Define<string>(
+            LogLevel.Error,
+            new EventId(1002, "CompletedCommandWithError"),
+            "Completed command {Command} with error");
+
+    private static readonly Action<ILogger, string, Exception?> _processingQuery =
+        LoggerMessage.Define<string>(
+            LogLevel.Information,
+            new EventId(2000, "ProcessingQuery"),
+            "Processing query {Query}");
+
+    private static readonly Action<ILogger, string, Exception?> _completedQuery =
+        LoggerMessage.Define<string>(
+            LogLevel.Information,
+            new EventId(2001, "CompletedQuery"),
+            "Completed query {Query}");
+
+    private static readonly Action<ILogger, string, Exception?> _completedQueryWithError =
+        LoggerMessage.Define<string>(
+            LogLevel.Error,
+            new EventId(2002, "CompletedQueryWithError"),
+            "Completed query {Query} with error");
+
+    #endregion
+
+    internal sealed class CommandHandler<TCommand, TResponse>(
+        ICommandHandler<TCommand, TResponse> innerHandler,
+        ILogger<CommandHandler<TCommand, TResponse>> logger)
+        : ICommandHandler<TCommand, TResponse>
+        where TCommand : ICommand<TResponse>
+    {
+        public async Task<Result<TResponse>> Handle(
+            TCommand command,
+            CancellationToken cancellationToken)
+        {
+            string commandName = typeof(TCommand).Name;
+
+            _processingCommand(logger, commandName, null);
+
+            Result<TResponse> result =
+                await innerHandler.Handle(command, cancellationToken);
+
+            if (result.IsSuccess)
+            {
+                _completedCommand(logger, commandName, null);
+            }
+            else
+            {
+                using (LogContext.PushProperty("Error", result.Error, true))
+                {
+                    _completedCommandWithError(logger, commandName, null);
+                }
+            }
+
+            return result;
+        }
+    }
+
+    internal sealed class CommandBaseHandler<TCommand>(
+        ICommandHandler<TCommand> innerHandler,
+        ILogger<CommandBaseHandler<TCommand>> logger)
+        : ICommandHandler<TCommand>
+        where TCommand : ICommand
+    {
+        public async Task<Result> Handle(
+            TCommand command,
+            CancellationToken cancellationToken)
+        {
+            string commandName = typeof(TCommand).Name;
+
+            _processingCommand(logger, commandName, null);
+
+            Result result =
+                await innerHandler.Handle(command, cancellationToken);
+
+            if (result.IsSuccess)
+            {
+                _completedCommand(logger, commandName, null);
+            }
+            else
+            {
+                using (LogContext.PushProperty("Error", result.Error, true))
+                {
+                    _completedCommandWithError(logger, commandName, null);
+                }
+            }
+
+            return result;
+        }
+    }
+
+    internal sealed class QueryHandler<TQuery, TResponse>(
+        IQueryHandler<TQuery, TResponse> innerHandler,
+        ILogger<QueryHandler<TQuery, TResponse>> logger)
+        : IQueryHandler<TQuery, TResponse>
+        where TQuery : IQuery<TResponse>
+    {
+        public async Task<Result<TResponse>> Handle(
+            TQuery query,
+            CancellationToken cancellationToken)
+        {
+            string queryName = typeof(TQuery).Name;
+
+            _processingQuery(logger, queryName, null);
+
+            Result<TResponse> result =
+                await innerHandler.Handle(query, cancellationToken);
+
+            if (result.IsSuccess)
+            {
+                _completedQuery(logger, queryName, null);
+            }
+            else
+            {
+                using (LogContext.PushProperty("Error", result.Error, true))
+                {
+                    _completedQueryWithError(logger, queryName, null);
+                }
+            }
+
+            return result;
+        }
+    }
+}

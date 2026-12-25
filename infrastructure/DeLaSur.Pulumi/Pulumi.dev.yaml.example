@@ -1,0 +1,6 @@
+﻿config:
+  azure-native:location: eastus
+  delasur-infrastructure:apiImageName: delasur-api
+  delasur-infrastructure:apiImageTag: latest
+  delasur-infrastructure:sqlAdminLogin: delasuradmin
+  delasur-infrastructure:environmentName: development

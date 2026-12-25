@@ -1,0 +1,973 @@
+Using launch settings from de-la-sur-backend\src\DeLaSur.Api\Properties\launchSettings.json...
+[11:57:14 INF] User profile is available. Using 'C:\Users\Andre Ramirez\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[11:57:14 INF] Now listening on: http://localhost:5000
+[11:57:14 INF] Application started. Press Ctrl+C to shut down.
+[11:57:14 INF] Hosting environment: Development
+[11:57:14 INF] Content root path: C:\Users\Andre Ramirez\Documents\DeLaSur10\de-la-sur-backend\src\DeLaSur.Api
+[11:57:14 WRN] No store type was specified for the decimal property 'Discount' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'ExchangeRate' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'OtherCosts' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Tax' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Total' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Carat' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Height' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Length' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Price' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Width' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Total' on entity type 'GoodsReceipt'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Carat' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Height' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Length' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Price' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:14 WRN] No store type was specified for the decimal property 'Width' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[11:57:15 INF] Executed DbCommand (16ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [p].[Id], [p].[ContentType], [p].[Data], [p].[FileName], [p].[IsPrimary], [p].[ProductId], [p].[SortOrder], [p].[StorageKey]
+FROM [dbo].[ProductImage] AS [p]
+WHERE [p].[StorageKey] IS NULL AND [p].[Data] IS NOT NULL
+[11:57:15 INF] Executed DbCommand (21ms) [Parameters=[@staleBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 2 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @staleBefore)
+[11:57:15 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:20 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:20 INF] Executed DbCommand (12ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:57:20 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:57:20 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:57:20 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:57:20 INF] Received HTTP response headers after 455.4581ms - 200
+[11:57:20 INF] End processing HTTP request after 462.5514ms - 200
+[11:57:20 INF] Executed DbCommand (7ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:57:21 INF] Request starting HTTP/1.1 GET http://localhost:5000/health - null null
+[11:57:21 INF] Executing endpoint 'Health checks'
+[11:57:21 INF] Executed endpoint 'Health checks'
+[11:57:21 INF] HTTP GET /health responded 200 in 57.2415 ms
+[11:57:21 INF] Request finished HTTP/1.1 GET http://localhost:5000/health - 200 null application/json 313.8834ms
+[11:57:21 INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+[11:57:21 INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+[11:57:21 INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 240.1884ms
+[11:57:25 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:30 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:35 INF] Executed DbCommand (10ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:40 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:40 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:57:40 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:57:40 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:57:40 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:57:41 INF] Received HTTP response headers after 108.5911ms - 200
+[11:57:41 INF] End processing HTTP request after 109.3338ms - 200
+[11:57:41 INF] Executed DbCommand (6ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:57:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:51 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:57:56 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:01 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:06 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:11 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:16 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:21 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:21 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:58:21 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:58:21 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:58:21 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:58:21 INF] Received HTTP response headers after 132.1993ms - 200
+[11:58:21 INF] End processing HTTP request after 133.1759ms - 200
+[11:58:21 INF] Executed DbCommand (6ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:58:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:31 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:36 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:41 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:41 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:58:41 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:58:41 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:58:41 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:58:41 INF] Received HTTP response headers after 117.4919ms - 200
+[11:58:41 INF] End processing HTTP request after 118.2204ms - 200
+[11:58:41 INF] Executed DbCommand (4ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:58:46 INF] Executed DbCommand (17ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:51 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:58:56 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:01 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:06 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials - null null
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials/catalogs - null null
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/users/me - null null
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials - null null
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/users/me - null null
+[11:59:07 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials/catalogs - null null
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials - 204 null null 5.0546ms
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials/catalogs - 204 null null 4.6535ms
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials - 204 null null 4.8329ms
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/users/me - 204 null null 4.8434ms
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/users/me - 204 null null 4.6892ms
+[11:59:07 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/rawmaterials/catalogs - 204 null null 5.7835ms
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/rawmaterials - null null
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/rawmaterials/catalogs - null null
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/users/me - null null
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/Users/me'
+[11:59:07 INF] Processing query GetCurrentUserQuery
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/RawMaterials/catalogs'
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/RawMaterials/'
+[11:59:07 INF] Processing query GetRawMaterialCatalogsQuery
+[11:59:07 INF] Processing query GetRawMaterialsQuery
+[11:59:07 INF] Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name]
+FROM [dbo].[Clarity] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[Carat], [i].[Height], [i].[ItemId], [i].[Length], [i].[Name], [i].[RowVersion], [i].[Stock], [i].[VaultId], [i].[Width], [v].[Id], [v].[CreatedAt], [v].[CreatedBy], [v].[IsActive], [v].[Name], [v].[UpdatedAt], [v].[UpdatedBy], [v].[VaultTypeId]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[@userContext_UserId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[AccountTokenExpiresAt], [u1].[AccountTokenHash], [u1].[AccountTokenPurpose], [u1].[Email], [u1].[EmailVerifiedAt], [u1].[FirstName], [u1].[IsActive], [u1].[LastName], [u1].[PasswordHash], [u1].[RefreshTokenExpiresAt], [u1].[RefreshTokenHash], [u0].[UserId], [u0].[Role]
+FROM (
+    SELECT TOP(2) [u].[Id], [u].[AccountTokenExpiresAt], [u].[AccountTokenHash], [u].[AccountTokenPurpose], [u].[Email], [u].[EmailVerifiedAt], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[RefreshTokenExpiresAt], [u].[RefreshTokenHash]
+    FROM [dbo].[User] AS [u]
+    WHERE [u].[Id] = @userContext_UserId AND [u].[IsActive] = CAST(1 AS bit)
+) AS [u1]
+LEFT JOIN [dbo].[UserRole] AS [u0] ON [u1].[Id] = [u0].[UserId]
+ORDER BY [u1].[Id], [u0].[UserId]
+[11:59:07 INF] Completed query GetCurrentUserQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Writing value of type 'CurrentUserResponse' as Json.
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/Users/me'
+[11:59:07 INF] HTTP GET /api/users/me responded 200 in 147.5277 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/users/me - 200 null application/json; charset=utf-8 150.9006ms
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/users/me - null null
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name], [c].[ColorHex]
+FROM [dbo].[Color] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/Users/me'
+[11:59:07 INF] Processing query GetCurrentUserQuery
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name]
+FROM [dbo].[Cut] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[@userContext_UserId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[AccountTokenExpiresAt], [u1].[AccountTokenHash], [u1].[AccountTokenPurpose], [u1].[Email], [u1].[EmailVerifiedAt], [u1].[FirstName], [u1].[IsActive], [u1].[LastName], [u1].[PasswordHash], [u1].[RefreshTokenExpiresAt], [u1].[RefreshTokenHash], [u0].[UserId], [u0].[Role]
+FROM (
+    SELECT TOP(2) [u].[Id], [u].[AccountTokenExpiresAt], [u].[AccountTokenHash], [u].[AccountTokenPurpose], [u].[Email], [u].[EmailVerifiedAt], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[RefreshTokenExpiresAt], [u].[RefreshTokenHash]
+    FROM [dbo].[User] AS [u]
+    WHERE [u].[Id] = @userContext_UserId AND [u].[IsActive] = CAST(1 AS bit)
+) AS [u1]
+LEFT JOIN [dbo].[UserRole] AS [u0] ON [u1].[Id] = [u0].[UserId]
+ORDER BY [u1].[Id], [u0].[UserId]
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [g].[Id], [g].[ClarityId], [g].[ColorId], [g].[CreatedAt], [g].[CreatedBy], [g].[CutId], [g].[GemSubcategoryId], [g].[IsActive], [g].[ItemId], [g].[UpdatedAt], [g].[UpdatedBy], [i].[Id], [i].[CreatedAt], [i].[CreatedBy], [i].[Description], [i].[IsActive], [i].[Name], [i].[UpdatedAt], [i].[UpdatedBy], [c].[Id], [c].[Code], [c].[Name], [c0].[Id], [c0].[Code], [c0].[ColorHex], [c0].[Name], [c1].[Id], [c1].[Code], [c1].[Name], [g0].[Id], [g0].[Code], [g0].[GemCategoryId], [g0].[Name]
+FROM [dbo].[Gem] AS [g]
+INNER JOIN [dbo].[Item] AS [i] ON [g].[ItemId] = [i].[Id]
+INNER JOIN [dbo].[Clarity] AS [c] ON [g].[ClarityId] = [c].[Id]
+INNER JOIN [dbo].[Color] AS [c0] ON [g].[ColorId] = [c0].[Id]
+INNER JOIN [dbo].[Cut] AS [c1] ON [g].[CutId] = [c1].[Id]
+INNER JOIN [dbo].[GemSubcategory] AS [g0] ON [g].[GemSubcategoryId] = [g0].[Id]
+[11:59:07 INF] Completed query GetCurrentUserQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Writing value of type 'CurrentUserResponse' as Json.
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/Users/me'
+[11:59:07 INF] HTTP GET /api/users/me responded 200 in 9.7050 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/users/me - 200 null application/json; charset=utf-8 11.4002ms
+[11:59:07 INF] Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [g].[Id], [g].[Code], [g].[Name]
+FROM [dbo].[GemSubcategory] AS [g]
+ORDER BY [g].[Name]
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [m].[Id], [m].[Code], [m].[Name]
+FROM [dbo].[MetalSubcategory] AS [m]
+ORDER BY [m].[Name]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [p].[Id], [p].[MetalSubcategoryId], [p].[Code], [p].[Name]
+FROM [dbo].[Purity] AS [p]
+ORDER BY [p].[Name]
+[11:59:07 INF] Completed query GetRawMaterialCatalogsQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Writing value of type 'RawMaterialCatalogsResponse' as Json.
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/RawMaterials/catalogs'
+[11:59:07 INF] HTTP GET /api/rawmaterials/catalogs responded 200 in 179.4196 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/rawmaterials/catalogs - 200 null application/json; charset=utf-8 182.4528ms
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [m].[Id], [m].[ColorId], [m].[CreatedAt], [m].[CreatedBy], [m].[IsActive], [m].[ItemId], [m].[MetalSubcategoryId], [m].[PurityId], [m].[UpdatedAt], [m].[UpdatedBy], [i].[Id], [i].[CreatedAt], [i].[CreatedBy], [i].[Description], [i].[IsActive], [i].[Name], [i].[UpdatedAt], [i].[UpdatedBy], [c].[Id], [c].[Code], [c].[ColorHex], [c].[Name], [p].[Id], [p].[Code], [p].[MetalSubcategoryId], [p].[Name], [m0].[Id], [m0].[Code], [m0].[MetalCategoryId], [m0].[Name]
+FROM [dbo].[Metal] AS [m]
+INNER JOIN [dbo].[Item] AS [i] ON [m].[ItemId] = [i].[Id]
+INNER JOIN [dbo].[Color] AS [c] ON [m].[ColorId] = [c].[Id]
+INNER JOIN [dbo].[Purity] AS [p] ON [m].[PurityId] = [p].[Id]
+INNER JOIN [dbo].[MetalSubcategory] AS [m0] ON [m].[MetalSubcategoryId] = [m0].[Id]
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/rawmaterials/catalogs - null null
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/RawMaterials/catalogs'
+[11:59:07 INF] Processing query GetRawMaterialCatalogsQuery
+[11:59:07 INF] Completed query GetRawMaterialsQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name]
+FROM [dbo].[Clarity] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name], [c].[ColorHex]
+FROM [dbo].[Color] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Writing value of type 'List`1' as Json.
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Code], [c].[Name]
+FROM [dbo].[Cut] AS [c]
+ORDER BY [c].[Name]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [g].[Id], [g].[Code], [g].[Name]
+FROM [dbo].[GemSubcategory] AS [g]
+ORDER BY [g].[Name]
+[11:59:07 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [m].[Id], [m].[Code], [m].[Name]
+FROM [dbo].[MetalSubcategory] AS [m]
+ORDER BY [m].[Name]
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/RawMaterials/'
+[11:59:07 INF] HTTP GET /api/rawmaterials responded 200 in 197.0354 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/rawmaterials - 200 null application/json; charset=utf-8 199.6542ms
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [p].[Id], [p].[MetalSubcategoryId], [p].[Code], [p].[Name]
+FROM [dbo].[Purity] AS [p]
+ORDER BY [p].[Name]
+[11:59:07 INF] Completed query GetRawMaterialCatalogsQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Writing value of type 'RawMaterialCatalogsResponse' as Json.
+[11:59:07 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/rawmaterials - null null
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/RawMaterials/catalogs'
+[11:59:07 INF] CORS policy execution successful.
+[11:59:07 INF] HTTP GET /api/rawmaterials/catalogs responded 200 in 16.0934 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/rawmaterials/catalogs - 200 null application/json; charset=utf-8 17.5921ms
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[11:59:07 INF] Executing endpoint 'HTTP: GET api/RawMaterials/'
+[11:59:07 INF] Processing query GetRawMaterialsQuery
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[Carat], [i].[Height], [i].[ItemId], [i].[Length], [i].[Name], [i].[RowVersion], [i].[Stock], [i].[VaultId], [i].[Width], [v].[Id], [v].[CreatedAt], [v].[CreatedBy], [v].[IsActive], [v].[Name], [v].[UpdatedAt], [v].[UpdatedBy], [v].[VaultTypeId]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [g].[Id], [g].[ClarityId], [g].[ColorId], [g].[CreatedAt], [g].[CreatedBy], [g].[CutId], [g].[GemSubcategoryId], [g].[IsActive], [g].[ItemId], [g].[UpdatedAt], [g].[UpdatedBy], [i].[Id], [i].[CreatedAt], [i].[CreatedBy], [i].[Description], [i].[IsActive], [i].[Name], [i].[UpdatedAt], [i].[UpdatedBy], [c].[Id], [c].[Code], [c].[Name], [c0].[Id], [c0].[Code], [c0].[ColorHex], [c0].[Name], [c1].[Id], [c1].[Code], [c1].[Name], [g0].[Id], [g0].[Code], [g0].[GemCategoryId], [g0].[Name]
+FROM [dbo].[Gem] AS [g]
+INNER JOIN [dbo].[Item] AS [i] ON [g].[ItemId] = [i].[Id]
+INNER JOIN [dbo].[Clarity] AS [c] ON [g].[ClarityId] = [c].[Id]
+INNER JOIN [dbo].[Color] AS [c0] ON [g].[ColorId] = [c0].[Id]
+INNER JOIN [dbo].[Cut] AS [c1] ON [g].[CutId] = [c1].[Id]
+INNER JOIN [dbo].[GemSubcategory] AS [g0] ON [g].[GemSubcategoryId] = [g0].[Id]
+[11:59:07 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [m].[Id], [m].[ColorId], [m].[CreatedAt], [m].[CreatedBy], [m].[IsActive], [m].[ItemId], [m].[MetalSubcategoryId], [m].[PurityId], [m].[UpdatedAt], [m].[UpdatedBy], [i].[Id], [i].[CreatedAt], [i].[CreatedBy], [i].[Description], [i].[IsActive], [i].[Name], [i].[UpdatedAt], [i].[UpdatedBy], [c].[Id], [c].[Code], [c].[ColorHex], [c].[Name], [p].[Id], [p].[Code], [p].[MetalSubcategoryId], [p].[Name], [m0].[Id], [m0].[Code], [m0].[MetalCategoryId], [m0].[Name]
+FROM [dbo].[Metal] AS [m]
+INNER JOIN [dbo].[Item] AS [i] ON [m].[ItemId] = [i].[Id]
+INNER JOIN [dbo].[Color] AS [c] ON [m].[ColorId] = [c].[Id]
+INNER JOIN [dbo].[Purity] AS [p] ON [m].[PurityId] = [p].[Id]
+INNER JOIN [dbo].[MetalSubcategory] AS [m0] ON [m].[MetalSubcategoryId] = [m0].[Id]
+[11:59:07 INF] Completed query GetRawMaterialsQuery
+[11:59:07 INF] Setting HTTP status code 200.
+[11:59:07 INF] Writing value of type 'List`1' as Json.
+[11:59:07 INF] Executed endpoint 'HTTP: GET api/RawMaterials/'
+[11:59:07 INF] HTTP GET /api/rawmaterials responded 200 in 10.1362 ms
+[11:59:07 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/rawmaterials - 200 null application/json; charset=utf-8 11.092ms
+[11:59:11 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:16 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:21 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:59:21 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:59:21 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:59:21 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:59:22 INF] Received HTTP response headers after 406.9798ms - 200
+[11:59:22 INF] End processing HTTP request after 407.5066ms - 200
+[11:59:22 INF] Executed DbCommand (6ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:59:27 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:32 INF] Executed DbCommand (8ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/products - null null
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/store/payments/status - null null
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - null null
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/Catalog/products'
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/store/payments/status'
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/Catalog/gems'
+[11:59:33 INF] Processing query GetProductCatalogQuery
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Processing query GetGemCatalogQuery
+[11:59:33 INF] Writing value of type '<>f__AnonymousType5`3' as Json.
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/store/payments/status'
+[11:59:33 INF] HTTP GET /api/store/payments/status responded 200 in 4.5204 ms
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/store/payments/status - 200 null application/json; charset=utf-8 5.5394ms
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/store/payments/status - null null
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/store/payments/status'
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Writing value of type '<>f__AnonymousType5`3' as Json.
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/store/payments/status'
+[11:59:33 INF] HTTP GET /api/store/payments/status responded 200 in 2.1705 ms
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/store/payments/status - 200 null application/json; charset=utf-8 3.7147ms
+[11:59:33 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Gem] AS [g] ON [i0].[Id] = [g].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [g].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[11:59:33 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency], (
+    SELECT TOP(1) N'/api/ProductImages/' + CAST([p0].[Id] AS nvarchar(max))
+    FROM [dbo].[ProductImage] AS [p0]
+    WHERE [p0].[ProductId] = [p].[Id]
+    ORDER BY [p0].[IsPrimary] DESC, [p0].[SortOrder])
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Product] AS [p] ON [i0].[Id] = [p].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [p].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[11:59:33 INF] Completed query GetGemCatalogQuery
+[11:59:33 INF] Completed query GetProductCatalogQuery
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Writing value of type 'List`1' as Json.
+[11:59:33 INF] Writing value of type 'List`1' as Json.
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/Catalog/products'
+[11:59:33 INF] HTTP GET /api/Catalog/products responded 200 in 25.8341 ms
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/products - 200 null application/json; charset=utf-8 26.9431ms
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/products - null null
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/Catalog/products'
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/Catalog/gems'
+[11:59:33 INF] HTTP GET /api/Catalog/gems responded 200 in 27.9051 ms
+[11:59:33 INF] Processing query GetProductCatalogQuery
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - 200 null application/json; charset=utf-8 28.8403ms
+[11:59:33 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - null null
+[11:59:33 INF] CORS policy execution successful.
+[11:59:33 INF] Executing endpoint 'HTTP: GET api/Catalog/gems'
+[11:59:33 INF] Processing query GetGemCatalogQuery
+[11:59:33 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency], (
+    SELECT TOP(1) N'/api/ProductImages/' + CAST([p0].[Id] AS nvarchar(max))
+    FROM [dbo].[ProductImage] AS [p0]
+    WHERE [p0].[ProductId] = [p].[Id]
+    ORDER BY [p0].[IsPrimary] DESC, [p0].[SortOrder])
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Product] AS [p] ON [i0].[Id] = [p].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [p].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[11:59:33 INF] Completed query GetProductCatalogQuery
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Writing value of type 'List`1' as Json.
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/Catalog/products'
+[11:59:33 INF] HTTP GET /api/Catalog/products responded 200 in 5.3059 ms
+[11:59:33 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Gem] AS [g] ON [i0].[Id] = [g].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [g].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/products - 200 null application/json; charset=utf-8 6.4223ms
+[11:59:33 INF] Completed query GetGemCatalogQuery
+[11:59:33 INF] Setting HTTP status code 200.
+[11:59:33 INF] Writing value of type 'List`1' as Json.
+[11:59:33 INF] Executed endpoint 'HTTP: GET api/Catalog/gems'
+[11:59:33 INF] HTTP GET /api/Catalog/gems responded 200 in 4.2764 ms
+[11:59:33 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - 200 null application/json; charset=utf-8 5.0257ms
+[11:59:37 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:42 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:42 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[11:59:42 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[11:59:42 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:59:42 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[11:59:42 INF] Received HTTP response headers after 113.3674ms - 200
+[11:59:42 INF] End processing HTTP request after 114.8873ms - 200
+[11:59:42 INF] Executed DbCommand (4ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[11:59:47 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:52 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[11:59:57 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:02 INF] Executed DbCommand (8ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/store/payments/status - null null
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/products - null null
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - null null
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/store/payments/status'
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/Catalog/products'
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/Catalog/gems'
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Writing value of type '<>f__AnonymousType5`3' as Json.
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/store/payments/status'
+[12:00:04 INF] HTTP GET /api/store/payments/status responded 200 in 2.5547 ms
+[12:00:04 INF] Processing query GetGemCatalogQuery
+[12:00:04 INF] Processing query GetProductCatalogQuery
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/store/payments/status - 200 null application/json; charset=utf-8 3.9471ms
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/store/payments/status - null null
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/store/payments/status'
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Writing value of type '<>f__AnonymousType5`3' as Json.
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/store/payments/status'
+[12:00:04 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency], (
+    SELECT TOP(1) N'/api/ProductImages/' + CAST([p0].[Id] AS nvarchar(max))
+    FROM [dbo].[ProductImage] AS [p0]
+    WHERE [p0].[ProductId] = [p].[Id]
+    ORDER BY [p0].[IsPrimary] DESC, [p0].[SortOrder])
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Product] AS [p] ON [i0].[Id] = [p].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [p].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[12:00:04 INF] HTTP GET /api/store/payments/status responded 200 in 0.9801 ms
+[12:00:04 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Gem] AS [g] ON [i0].[Id] = [g].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [g].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[12:00:04 INF] Completed query GetProductCatalogQuery
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/store/payments/status - 200 null application/json; charset=utf-8 2.0721ms
+[12:00:04 INF] Completed query GetGemCatalogQuery
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Writing value of type 'List`1' as Json.
+[12:00:04 INF] Writing value of type 'List`1' as Json.
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/Catalog/products'
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/Catalog/gems'
+[12:00:04 INF] HTTP GET /api/Catalog/products responded 200 in 7.3313 ms
+[12:00:04 INF] HTTP GET /api/Catalog/gems responded 200 in 7.3506 ms
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/products - 200 null application/json; charset=utf-8 8.9382ms
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - 200 null application/json; charset=utf-8 8.8845ms
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/products - null null
+[12:00:04 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - null null
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] CORS policy execution successful.
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/Catalog/gems'
+[12:00:04 INF] Executing endpoint 'HTTP: GET api/Catalog/products'
+[12:00:04 INF] Processing query GetGemCatalogQuery
+[12:00:04 INF] Processing query GetProductCatalogQuery
+[12:00:04 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency], (
+    SELECT TOP(1) N'/api/ProductImages/' + CAST([p0].[Id] AS nvarchar(max))
+    FROM [dbo].[ProductImage] AS [p0]
+    WHERE [p0].[ProductId] = [p].[Id]
+    ORDER BY [p0].[IsPrimary] DESC, [p0].[SortOrder])
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Product] AS [p] ON [i0].[Id] = [p].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [p].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[12:00:04 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[ItemId], [i].[Name], [i0].[Description], [i].[Stock], [i].[VaultId], [v].[Name], [i].[Length], [i].[Width], [i].[Height], [i].[Carat], [i1].[Amount], [i1].[Currency]
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Gem] AS [g] ON [i0].[Id] = [g].[ItemId]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+INNER JOIN [dbo].[ItemStockPrice] AS [i1] ON [i].[Id] = [i1].[ItemStockId]
+WHERE [i1].[Amount] > 0.0 AND [i].[Stock] > 0 AND [g].[IsActive] = CAST(1 AS bit) AND [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name], [i].[Id]
+[12:00:04 INF] Completed query GetProductCatalogQuery
+[12:00:04 INF] Completed query GetGemCatalogQuery
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Setting HTTP status code 200.
+[12:00:04 INF] Writing value of type 'List`1' as Json.
+[12:00:04 INF] Writing value of type 'List`1' as Json.
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/Catalog/products'
+[12:00:04 INF] Executed endpoint 'HTTP: GET api/Catalog/gems'
+[12:00:04 INF] HTTP GET /api/Catalog/products responded 200 in 4.1754 ms
+[12:00:04 INF] HTTP GET /api/Catalog/gems responded 200 in 4.5209 ms
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/products - 200 null application/json; charset=utf-8 5.3028ms
+[12:00:04 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Catalog/gems - 200 null application/json; charset=utf-8 5.2966ms
+[12:00:07 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:12 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:17 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:22 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:22 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[12:00:22 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[12:00:22 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:00:22 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:00:22 INF] Received HTTP response headers after 124.782ms - 200
+[12:00:22 INF] End processing HTTP request after 125.5858ms - 200
+[12:00:22 INF] Executed DbCommand (8ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[12:00:27 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:32 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:37 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:42 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:42 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[12:00:42 INF] Executed DbCommand (2ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[12:00:42 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:00:42 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:00:42 INF] Received HTTP response headers after 114.9091ms - 200
+[12:00:42 INF] End processing HTTP request after 116.1677ms - 200
+[12:00:42 INF] Executed DbCommand (5ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[12:00:47 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:52 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:00:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:02 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:07 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:12 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:17 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:22 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:22 INF] Executed DbCommand (11ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[12:01:22 INF] Executed DbCommand (3ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[12:01:22 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:01:22 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:01:23 INF] Received HTTP response headers after 424.636ms - 200
+[12:01:23 INF] End processing HTTP request after 425.2084ms - 200
+[12:01:23 INF] Executed DbCommand (8ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[12:01:28 INF] Executed DbCommand (15ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:33 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:38 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:43 INF] Executed DbCommand (32ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:43 INF] Executed DbCommand (17ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[12:01:43 INF] Executed DbCommand (12ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[12:01:43 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:01:43 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:01:43 INF] Received HTTP response headers after 117.8792ms - 200
+[12:01:43 INF] End processing HTTP request after 118.3217ms - 200
+[12:01:43 INF] Executed DbCommand (5ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+[12:01:48 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:01:58 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:08 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:13 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:18 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:23 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @retryBefore='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1 AND ([e].[UpdatedAt] IS NULL OR [e].[UpdatedAt] < @retryBefore)
+ORDER BY [e].[UpdatedAt], [e].[Id]
+[12:02:23 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE [e]
+SET [e].[StatusId] = @p,
+    [e].[UpdatedAt] = @p2
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId AND [e].[StatusId] = 1
+[12:02:23 INF] Executed DbCommand (1ms) [Parameters=[@invoiceId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[Id] = @invoiceId
+[12:02:23 INF] Start processing HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:02:23 INF] Sending HTTP request POST https://api.nubefact.com/api/v1/3304391d-5d31-44e3-91d0-63fb53b2be71
+[12:02:23 INF] Received HTTP response headers after 111.6345ms - 200
+[12:02:23 INF] End processing HTTP request after 113.191ms - 200
+[12:02:23 INF] Executed DbCommand (11ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [dbo].[ElectronicInvoice] SET [StatusId] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;

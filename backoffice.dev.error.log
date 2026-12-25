@@ -1,0 +1,21 @@
+5:51:08 AM [vite] Internal server error:   x Expected '</', got '}'
+     ,-[C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/views/products/index.tsx:299:1]
+ 296 |                 {image.isPrimary ? <Badge bg="primary" className="position-absolute top-0 start-0 m-1">Principal</Badge> : null}
+ 297 |                 <Button type="button" variant="danger" size="sm" className="position-absolute bottom-0 end-0 m-1" aria-label={`Eliminar ${image.fileName}`} onClick={() => stageImageDeletion(image.id)}><TbTrash /></Button>
+ 298 |               </div>)}</div>
+ 299 |             </>}
+     :                ^
+ 300 |           </CardBody></Card>
+ 301 |           {editingId && <Form.Check className="mt-3" type="switch" label="Producto activo" checked={form.isActive} onChange={event => setForm(current => ({ ...current, isActive: event.target.checked }))} />}
+ 302 |         </Modal.Body>
+     `----
+
+
+Caused by:
+    Syntax Error
+  Plugin: vite:react-swc
+  File: C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/views/products/index.tsx
+  
+10:41:44 PM [vite] (client) Pre-transform error: Failed to load url /src/layouts/components/data.ts (resolved id: C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/data.ts) in C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/topbar/components/UserProfile.tsx. Does the file exist?
+10:41:44 PM [vite] (client) Pre-transform error: Failed to load url /src/layouts/components/data.ts (resolved id: C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/data.ts) in C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/topbar/components/UserProfile.tsx. Does the file exist?
+10:41:44 PM [vite] (client) Pre-transform error: Failed to load url /src/layouts/components/data.ts (resolved id: C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/data.ts) in C:/Users/Andre Ramirez/Documents/DeLaSur10/de-la-sur-backoffice/src/layouts/components/topbar/components/UserProfile.tsx. Does the file exist?

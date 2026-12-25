@@ -1,0 +1,1313 @@
+Using launch settings from src\DeLaSur.Api\Properties\launchSettings.json...
+[03:53:15 INF] User profile is available. Using 'C:\Users\Andre Ramirez\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[03:53:15 INF] Now listening on: http://localhost:5000
+[03:53:15 INF] Application started. Press Ctrl+C to shut down.
+[03:53:15 INF] Hosting environment: Development
+[03:53:15 INF] Content root path: C:\Users\Andre Ramirez\Documents\DeLaSur10\de-la-sur-backend\src\DeLaSur.Api
+[03:53:16 WRN] No store type was specified for the decimal property 'Discount' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'ExchangeRate' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'OtherCosts' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Tax' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Total' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Carat' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Height' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Length' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Price' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Width' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Total' on entity type 'GoodsReceipt'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Carat' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Height' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Length' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Price' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 WRN] No store type was specified for the decimal property 'Width' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[03:53:16 INF] Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 2
+[03:53:16 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:18 INF] Request starting HTTP/1.1 GET http://127.0.0.1:5000/api/ReferenceData - null null
+[03:53:18 INF] Executing endpoint 'HTTP: GET api/ReferenceData'
+[03:53:18 INF] Processing query GetReferenceDataQuery
+[03:53:19 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Code], [i].[Name]
+FROM [dbo].[IdentityDocumentType] AS [i]
+WHERE [i].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[SortOrder]
+[03:53:19 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [v].[Code], [v].[Name]
+FROM [dbo].[VoucherType] AS [v]
+WHERE [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [v].[SortOrder]
+[03:53:19 INF] Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Code], [c].[Name]
+FROM [dbo].[Currency] AS [c]
+WHERE [c].[IsActive] = CAST(1 AS bit)
+ORDER BY [c].[SortOrder]
+[03:53:19 INF] Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [p].[Code], [p].[Name]
+FROM [dbo].[PaymentTerm] AS [p]
+WHERE [p].[IsActive] = CAST(1 AS bit)
+ORDER BY [p].[SortOrder]
+[03:53:19 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Code], [c].[Name]
+FROM [dbo].[ComplaintStatus] AS [c]
+WHERE [c].[IsActive] = CAST(1 AS bit)
+ORDER BY [c].[SortOrder]
+[03:53:19 INF] Completed query GetReferenceDataQuery
+[03:53:19 INF] Setting HTTP status code 200.
+[03:53:19 INF] Writing value of type 'ReferenceDataResponse' as Json.
+[03:53:19 INF] Executed endpoint 'HTTP: GET api/ReferenceData'
+[03:53:19 INF] HTTP GET /api/ReferenceData responded 200 in 130.8950 ms
+[03:53:19 INF] Request finished HTTP/1.1 GET http://127.0.0.1:5000/api/ReferenceData - 200 null application/json; charset=utf-8 269.4941ms
+[03:53:19 INF] Request starting HTTP/1.1 GET http://127.0.0.1:5000/health - null null
+[03:53:19 INF] Executing endpoint 'Health checks'
+[03:53:19 INF] Executed endpoint 'Health checks'
+[03:53:19 INF] HTTP GET /health responded 200 in 59.2940 ms
+[03:53:19 INF] Request finished HTTP/1.1 GET http://127.0.0.1:5000/health - 200 null application/json 61.2712ms
+[03:53:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:31 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:36 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:41 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:51 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:53:56 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:01 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:06 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:11 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:16 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:26 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:31 INF] Executed DbCommand (19ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:36 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:41 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:51 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:54:56 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:01 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:06 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:11 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:16 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:21 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:31 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:36 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:41 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:51 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:55:56 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:01 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:06 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:11 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:16 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:31 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:36 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:41 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:51 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:56:56 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:01 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:06 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:11 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:16 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:21 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:32 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:37 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:42 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:47 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:52 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:57:57 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:02 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:07 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:12 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:17 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:22 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:27 INF] Executed DbCommand (8ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:32 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:37 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:42 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:47 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:52 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:58:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:02 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:07 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:12 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:17 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:22 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:27 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:32 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:37 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:42 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:47 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:52 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[03:59:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:02 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:07 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:12 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:17 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:22 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:27 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:32 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:37 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:42 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:47 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:52 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:00:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:02 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:07 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:12 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:17 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:22 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:27 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:32 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:37 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:42 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:47 INF] Executed DbCommand (7ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:52 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:01:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:02 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:07 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:12 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:17 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:22 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:27 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:32 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:37 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:42 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:47 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:52 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:02:57 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:02 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:07 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:12 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:17 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:22 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:27 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:32 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:37 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:42 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:47 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:52 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:03:57 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:02 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:07 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:12 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:17 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:22 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:27 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:32 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:37 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:42 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:47 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:52 INF] Executed DbCommand (19ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:04:57 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:03 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:08 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:13 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:18 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:23 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:28 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:33 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:38 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:43 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:48 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:05:58 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:08 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:13 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:18 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:23 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:28 INF] Executed DbCommand (18ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:33 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:38 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:43 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:48 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:06:58 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:08 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:13 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:18 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:23 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:28 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:33 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:38 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:43 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:48 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:07:58 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:08 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:13 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:18 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:23 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:28 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:33 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:38 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:43 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:48 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:53 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:08:58 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:08 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:13 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:18 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:23 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:28 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:33 INF] Executed DbCommand (33ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:38 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:43 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:48 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:09:58 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:03 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:08 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:13 INF] Executed DbCommand (16ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:18 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:23 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:28 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:33 INF] Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:38 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:43 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:48 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:53 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:10:58 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:03 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:08 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:13 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:18 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:23 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:28 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:33 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:38 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:44 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:49 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:54 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:11:59 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:04 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:09 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:14 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:19 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:24 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:29 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:34 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:39 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:44 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:49 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:54 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:12:59 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:04 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:09 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:14 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:19 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:24 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:29 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:34 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:39 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:44 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:49 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:54 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[04:13:59 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]

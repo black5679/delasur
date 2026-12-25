@@ -1,0 +1,36 @@
+// Core files
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+
+@import "variables";
+@import "variables-dark";
+
+@import "bootstrap/scss/bootstrap";
+
+@import "config/root";
+@import "config/theme-default";
+
+// Structure
+@import "structure/topbar";
+@import "structure/sidenav";
+@import "structure/layout";
+@import "structure/footer";
+
+// Components
+@import "components/buttons";
+@import "components/dropdown";
+@import "components/widgets";
+@import "components/tooltip";
+
+// Pages
+@import "pages/authentication";
+
+// View-specific styles
+@import "views/purchases";
+@import "views/products";
+@import "views/raw-materials";
+@import "views/users";
+@import "views/vaults";
+
+// Plugins
+@import "plugins/simplebar";

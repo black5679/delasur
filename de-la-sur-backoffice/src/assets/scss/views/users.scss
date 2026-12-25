@@ -1,0 +1,44 @@
+.users-module {
+  .user-stat { border: 0; box-shadow: 0 .35rem 1.25rem rgba(30, 39, 65, .055); }
+  .user-stat .card-body { display: flex; align-items: center; gap: 1rem; }
+  .user-stat .card-body > span { display: grid; width: 3rem; height: 3rem; place-items: center; border-radius: .85rem; background: rgba(111, 76, 255, .1); color: var(--bs-primary); font-size: 1.25rem; }
+  .user-stat .card-body > span.success { background: rgba(34, 136, 90, .1); color: #22885a; }
+  .user-stat .card-body > span.warning { background: rgba(229, 168, 50, .13); color: #a56d00; }
+  .user-stat .card-body div { display: flex; flex-direction: column; }
+  .user-stat small { color: var(--bs-secondary-color); }
+  .user-stat strong { font-size: 1.65rem; line-height: 1.15; }
+}
+.users-card { overflow: hidden; border: 0; box-shadow: 0 .5rem 1.75rem rgba(30, 39, 65, .07); }
+.users-toolbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; padding: 1.3rem 1.5rem; background: linear-gradient(135deg, rgba(111, 76, 255, .045), transparent 60%); }
+.users-toolbar > div:first-child > span { color: var(--bs-primary); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.users-toolbar h4 { margin: .15rem 0; font-weight: 750; }
+.users-toolbar p { margin: 0; color: var(--bs-secondary-color); font-size: .82rem; }
+.users-actions { display: flex; align-items: center; gap: .6rem; }
+.users-actions label { position: relative; width: 250px; }
+.users-actions label svg { position: absolute; top: 50%; left: .75rem; z-index: 2; color: var(--bs-secondary-color); transform: translateY(-50%); }
+.users-actions label input { padding-left: 2.2rem; }
+.users-actions .form-select { width: 120px; }
+.users-table th { padding: .8rem 1.25rem; border-bottom-width: 1px; background: rgba(40, 48, 70, .025); color: var(--bs-secondary-color); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+.users-table td { padding: .85rem 1.25rem; vertical-align: middle; font-size: .82rem; }
+.user-identity { display: flex; align-items: center; gap: .75rem; }
+.user-identity > span { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border-radius: 50%; background: linear-gradient(135deg, rgba(111, 76, 255, .16), rgba(36, 184, 215, .12)); color: var(--bs-primary); font-size: .72rem; font-weight: 800; text-transform: uppercase; }
+.user-identity > div { display: flex; flex-direction: column; }
+.user-identity strong { font-size: .84rem; }
+.user-identity small { color: var(--bs-secondary-color); font-size: .68rem; }
+.user-status { display: inline-flex; align-items: center; gap: .4rem; font-size: .76rem; }
+.user-status i { width: .45rem; height: .45rem; border-radius: 50%; }
+.user-status.active i { background: #2ba86d; box-shadow: 0 0 0 3px rgba(43, 168, 109, .12); }
+.user-status.inactive { color: var(--bs-secondary-color); }
+.user-status.inactive i { background: #a8adb7; }
+.users-state { display: flex; min-height: 220px; align-items: center; justify-content: center; gap: .55rem; color: var(--bs-secondary-color); }
+@media (max-width: 992px) { .users-toolbar { align-items: stretch; flex-direction: column; } .users-actions { flex-wrap: wrap; } .users-actions label { width: 100%; } }
+@media (max-width: 576px) { .users-actions .form-select { flex: 1; } .users-actions > .btn:last-child { width: 100%; } }
+.user-role-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
+.user-role-options .form-check { min-height: 100%; margin: 0; padding: .75rem .75rem .75rem 2.1rem; border: 1px solid var(--bs-border-color); border-radius: .35rem; background: var(--bs-body-bg); }
+.user-role-options .form-check:has(.form-check-input:checked) { border-color: rgba(var(--bs-primary-rgb), .55); background: rgba(var(--bs-primary-rgb), .045); }
+.user-role-options .form-check-input { margin-left: -1.35rem; }
+.user-role-options label span { display: grid; gap: .15rem; }
+.user-role-options label strong { font-size: .78rem; font-weight: 600; }
+.user-role-options label small { color: var(--bs-secondary-color); font-size: .68rem; line-height: 1.3; }
+
+@media (max-width: 575.98px) { .user-role-options { grid-template-columns: 1fr; } }

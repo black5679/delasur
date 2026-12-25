@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: de-la-sur-backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Restore
+        run: dotnet restore DeLaSur.slnx
+      - name: Test with coverage
+        run: >-
+          dotnet test DeLaSur.slnx --no-restore
+          --settings coverlet.runsettings
+          --collect:"XPlat Code Coverage"
+          --results-directory TestResults/Coverage
+      - name: Enforce 75% line coverage
+        run: python3 scripts/check_coverage.py TestResults/Coverage --threshold 75
+      - name: Publish coverage reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-coverage
+          path: de-la-sur-backend/TestResults/Coverage/**/coverage.cobertura.xml
+          if-no-files-found: error
+
+  frontend:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: [de-la-sur-backoffice, de-la-sur-store]
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ${{ matrix.project }}/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

@@ -1,0 +1,84 @@
+//
+// _authentication.scss
+//
+
+// Authentication
+.auth-box {
+    @extend .position-relative;
+    @extend .min-vh-100;
+    padding: 50px;
+
+    .card-body {
+        padding: 50px;
+    }
+}
+
+// Auth Brand Logo (Light & Dark Mode)
+.auth-brand {
+    margin-bottom: 2rem;
+
+    .logo-dark {
+        display: block;
+    }
+
+    .logo-light {
+        display: none;
+    }
+}
+
+// Auth Page Side Image
+.card-side-img {
+    background-color: #23303c;
+}
+
+.auth-overlay {
+    background: linear-gradient(to top, #313a46, rgba(49,58,70, 0.8), rgba(49,58,70, 0.5));
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.875rem;
+
+    .form-check,
+    a {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 400px) {
+    .auth-box {
+        padding: 24px 12px;
+    }
+
+    .login-options {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
+
+// Dark mode
+html[data-bs-theme="dark"] {
+    .auth-brand {
+        .logo-light {
+            display: block;
+        }
+
+        .logo-dark {
+            display: none;
+        }
+    }
+}
+
+// Responsive
+@include media-breakpoint-up(md) {
+    .auth-box-form {
+        max-width: 500px;
+    }
+    .auth-sub-text {
+        max-width: 300px;
+    }
+}

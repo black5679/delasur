@@ -1,0 +1,9 @@
+
+> de-la-sur-backoffice@0.0.0 dev
+> vite --port 5173 --strictPort
+
+
+  VITE v7.3.0  ready in 1286 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose

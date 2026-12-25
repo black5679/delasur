@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "start cmd /k \"dotnet run --project de-la-sur-backend/src/DeLaSur.Api/DeLaSur.Api.csproj\" && start cmd /k \"cd de-la-sur-backoffice && npm run dev\" && start cmd /k \"cd de-la-sur-store && npm run dev\"",
+    "dev:store": "cd de-la-sur-store && npm run dev"
+  },
+  "dependencies": {
+    "react-select": "^5.10.2"
+  }
+}

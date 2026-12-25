@@ -1,0 +1,8 @@
+
+> de-la-sur-store@0.1.0 dev
+> vite --port 5174 --strictPort --host 127.0.0.1
+
+
+  VITE v7.3.6  ready in 277 ms
+
+  ➜  Local:   http://127.0.0.1:5174/

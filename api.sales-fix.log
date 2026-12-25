@@ -1,0 +1,286 @@
+Using launch settings from src\DeLaSur.Api\Properties\launchSettings.json...
+[21:36:35 INF] User profile is available. Using 'C:\Users\Andre Ramirez\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[21:36:35 INF] Now listening on: http://localhost:5000
+[21:36:35 INF] Application started. Press Ctrl+C to shut down.
+[21:36:35 INF] Hosting environment: Development
+[21:36:35 INF] Content root path: C:\Users\Andre Ramirez\Documents\DeLaSur10\de-la-sur-backend\src\DeLaSur.Api
+[21:36:35 WRN] No store type was specified for the decimal property 'Discount' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'ExchangeRate' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'OtherCosts' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Tax' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Total' on entity type 'Purchase'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Carat' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Height' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Length' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Price' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Width' on entity type 'PurchaseItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Total' on entity type 'GoodsReceipt'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Carat' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Height' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Length' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Price' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Subtotal' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:35 WRN] No store type was specified for the decimal property 'Width' on entity type 'GoodsReceiptItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+[21:36:36 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 2
+[21:36:36 INF] Executed DbCommand (16ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [p].[Id], [p].[ContentType], [p].[Data], [p].[FileName], [p].[IsPrimary], [p].[ProductId], [p].[SortOrder], [p].[StorageKey]
+FROM [dbo].[ProductImage] AS [p]
+WHERE [p].[StorageKey] IS NULL AND [p].[Data] IS NOT NULL
+[21:36:36 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:36:41 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:36:44 INF] Request starting HTTP/1.1 GET http://127.0.0.1:5000/health - null null
+[21:36:44 INF] Executing endpoint 'Health checks'
+[21:36:44 INF] Executed endpoint 'Health checks'
+[21:36:44 INF] HTTP GET /health responded 200 in 97.4234 ms
+[21:36:44 INF] Request finished HTTP/1.1 GET http://127.0.0.1:5000/health - 200 null application/json 391.8243ms
+[21:36:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:36:51 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:36:56 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:01 INF] Executed DbCommand (11ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:06 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:11 INF] Executed DbCommand (6ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:16 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:31 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:36 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:41 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:46 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:51 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:37:56 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:01 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:06 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:11 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:16 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:21 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:26 INF] Executed DbCommand (24ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:31 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:36 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:41 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:46 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:51 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:38:56 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:01 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:06 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:11 INF] Executed DbCommand (9ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:16 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:21 INF] Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:26 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:31 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/sales - null null
+[21:39:31 INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/pricing/item-stocks - null null
+[21:39:31 INF] CORS policy execution successful.
+[21:39:31 INF] CORS policy execution successful.
+[21:39:31 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/sales - 204 null null 5.1665ms
+[21:39:31 INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/pricing/item-stocks - 204 null null 5.2909ms
+[21:39:31 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/sales - null null
+[21:39:31 INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pricing/item-stocks - null null
+[21:39:31 INF] CORS policy execution successful.
+[21:39:31 INF] CORS policy execution successful.
+[21:39:31 INF] Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[21:39:31 INF] Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [u0].[Role]
+FROM [dbo].[User] AS [u]
+INNER JOIN [dbo].[UserRole] AS [u0] ON [u].[Id] = [u0].[UserId]
+WHERE [u].[Id] = @userId
+[21:39:31 INF] Executing endpoint 'HTTP: GET api/Pricing/item-stocks'
+[21:39:31 INF] Executing endpoint 'HTTP: GET api/Sales/'
+[21:39:31 INF] Processing query GetSalesQuery
+[21:39:31 INF] Processing query GetPricingItemsQuery
+[21:39:31 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [i].[Id], [i].[Name], [v].[Name], [i].[Stock], (
+    SELECT TOP(1) [i1].[Amount]
+    FROM [dbo].[ItemStockPrice] AS [i1]
+    WHERE [i1].[ItemStockId] = [i].[Id]), (
+    SELECT TOP(1) [i2].[Currency]
+    FROM [dbo].[ItemStockPrice] AS [i2]
+    WHERE [i2].[ItemStockId] = [i].[Id])
+FROM [dbo].[ItemStock] AS [i]
+INNER JOIN [dbo].[Item] AS [i0] ON [i].[ItemId] = [i0].[Id]
+INNER JOIN [dbo].[Vault] AS [v] ON [i].[VaultId] = [v].[Id]
+WHERE [i0].[IsActive] = CAST(1 AS bit) AND [v].[IsActive] = CAST(1 AS bit)
+ORDER BY [i].[Name]
+[21:39:31 INF] Completed query GetPricingItemsQuery
+[21:39:31 INF] Setting HTTP status code 200.
+[21:39:31 INF] Writing value of type 'PricingItemResponse[]' as Json.
+[21:39:31 INF] Executed endpoint 'HTTP: GET api/Pricing/item-stocks'
+[21:39:31 INF] HTTP GET /api/pricing/item-stocks responded 200 in 160.8975 ms
+[21:39:31 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pricing/item-stocks - 200 null application/json; charset=utf-8 165.3079ms
+[21:39:31 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[CreatedBy], [s].[CustomerDocumentNumber], [s].[CustomerName], [s].[IsActive], [s].[PaymentReference], [s].[SaleDate], [s].[Subtotal], [s].[TaxTotal], [s].[Total], [s].[UpdatedAt], [s].[UpdatedBy], [s0].[Id], [s0].[ItemId], [s0].[ItemStockId], [s0].[Name], [s0].[Quantity], [s0].[SaleId], [s0].[Subtotal], [s0].[UnitPrice]
+FROM [dbo].[Sale] AS [s]
+LEFT JOIN [dbo].[SaleItem] AS [s0] ON [s].[Id] = [s0].[SaleId]
+ORDER BY [s].[SaleDate] DESC, [s].[Id]
+[21:39:31 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[SaleId] IS NOT NULL
+[21:39:31 INF] Completed query GetSalesQuery
+[21:39:31 INF] Setting HTTP status code 200.
+[21:39:31 INF] Writing value of type 'SaleResponse[]' as Json.
+[21:39:31 INF] Executed endpoint 'HTTP: GET api/Sales/'
+[21:39:31 INF] HTTP GET /api/sales responded 200 in 203.6380 ms
+[21:39:31 INF] Request finished HTTP/1.1 GET http://localhost:5000/api/sales - 200 null application/json; charset=utf-8 207.8296ms
+[21:39:31 INF] Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:36 INF] Executed DbCommand (4ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]
+[21:39:41 INF] Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(@p) [e].[Id], [e].[CreatedAt], [e].[CreatedBy], [e].[CustomerDocumentNumber], [e].[CustomerName], [e].[IsActive], [e].[Number], [e].[ProviderDocumentReference], [e].[ProviderMessage], [e].[SaleId], [e].[Series], [e].[StatusId], [e].[TaxTotal], [e].[Total], [e].[Type], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [dbo].[ElectronicInvoice] AS [e]
+WHERE [e].[StatusId] = 1
+ORDER BY [e].[Id]

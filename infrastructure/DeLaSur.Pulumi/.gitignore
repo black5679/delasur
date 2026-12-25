@@ -1,0 +1,5 @@
+﻿# Pulumi local stacks can contain encrypted secrets and state metadata.
+infrastructure/DeLaSur.Pulumi/Pulumi.*.yaml
+!infrastructure/DeLaSur.Pulumi/Pulumi.dev.yaml.example
+infrastructure/DeLaSur.Pulumi/bin/
+infrastructure/DeLaSur.Pulumi/obj/

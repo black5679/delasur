@@ -1,0 +1,9 @@
+name: delasur-aws-infrastructure
+runtime: dotnet
+description: Infraestructura AWS para De La Sur.
+config:
+  aws:region:
+    value: us-east-1
+  delasur-aws-infrastructure:environmentName: development
+  delasur-aws-infrastructure:apiImageTag: latest
+  delasur-aws-infrastructure:databaseName: DeLaSur

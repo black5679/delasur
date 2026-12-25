@@ -1,0 +1,31 @@
+
+> de-la-sur-backoffice@0.0.0 dev
+> vite --port 5173 --strictPort --host 127.0.0.1
+
+
+  VITE v7.3.0  ready in 221 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+9:35:05 PM [vite] (client) hmr update /src/views/sales/index.tsx
+9:39:30 PM [vite] (client) hmr update /src/views/sales/index.tsx
+10:43:32 PM [vite] (client) hmr update /src/context/useAuthContext.tsx, /src/views/users/index.tsx, /src/views/sign-in/index.tsx
+10:43:33 PM [vite] (client) hmr update /src/views/sign-in/index.tsx
+10:43:33 PM [vite] (client) hmr update /src/context/useAuthContext.tsx
+10:43:33 PM [vite] (client) hmr invalidate /src/context/useAuthContext.tsx Could not Fast Refresh ("useAuthContext" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:43:33 PM [vite] (client) hmr update /src/components/AppWrapper.tsx, /src/routes/ProtectedRoute.tsx, /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/views/dashboard/index.tsx, /src/views/sign-in/index.tsx
+10:43:33 PM [vite] (client) hmr update /src/context/useAuthContext.tsx, /src/views/users/index.tsx, /src/views/sign-in/index.tsx, /src/views/dashboard/index.tsx, /src/views/sales/index.tsx, /src/views/pricing/index.tsx, /src/views/billing/index.tsx, /src/views/manufacturing/index.tsx, /src/views/purchasing/components/PurchasesCard.tsx, /src/views/receiving/index.tsx, /src/views/inventory/vaults/index.tsx, /src/views/suppliers/index.tsx, /src/views/products/index.tsx, /src/views/slot-types/index.tsx, /src/views/master-data/index.tsx, /src/views/raw-materials/index.tsx
+10:43:33 PM [vite] (client) hmr invalidate /src/context/useAuthContext.tsx Could not Fast Refresh ("useAuthContext" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:43:33 PM [vite] (client) hmr update /src/components/AppWrapper.tsx, /src/routes/ProtectedRoute.tsx, /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/views/dashboard/index.tsx, /src/views/sign-in/index.tsx
+10:51:25 PM [vite] (client) hmr update /src/components/AppLogo.tsx
+11:03:50 PM [vite] (client) hmr update /src/components/AppLogo.tsx
+11:03:50 PM [vite] (client) hmr update /src/layouts/components/topbar/index.tsx
+11:03:50 PM [vite] (client) hmr update /src/layouts/components/sidenav/index.tsx
+11:03:50 PM [vite] (client) page reload index.html
+11:12:15 PM [vite] (client) hmr update /src/components/AppLogo.tsx
+11:12:15 PM [vite] (client) hmr update /src/layouts/components/topbar/index.tsx
+11:12:15 PM [vite] (client) hmr update /src/layouts/components/sidenav/index.tsx
+11:12:16 PM [vite] (client) page reload index.html
+11:13:38 PM [vite] (client) hmr update /src/components/AppLogo.tsx
+11:13:38 PM [vite] (client) hmr update /src/assets/scss/app.scss
+11:17:08 PM [vite] (client) hmr update /src/components/AppLogo.tsx
+11:17:09 PM [vite] (client) hmr update /src/assets/scss/app.scss

@@ -1,0 +1,8 @@
+config:
+  aws:region: us-east-1
+  delasur-aws-infrastructure:environmentName: development
+  delasur-aws-infrastructure:apiImageTag: latest
+  delasur-aws-infrastructure:databaseName: DeLaSur
+  delasur-aws-infrastructure:dbUsername: delasuradmin
+  delasur-aws-infrastructure:availabilityZoneA: us-east-1a
+  delasur-aws-infrastructure:availabilityZoneB: us-east-1b

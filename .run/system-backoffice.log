@@ -1,0 +1,16 @@
+
+> de-la-sur-backoffice@0.0.0 dev
+> vite --port 5173 --strictPort
+
+
+  VITE v7.3.0  ready in 1168 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+9:52:05 AM [vite] (client) hmr update /src/views/raw-materials/index.tsx
+10:23:31 AM [vite] (client) hmr update /src/views/manufacturing/index.tsx
+10:23:40 AM [vite] (client) hmr update /src/views/manufacturing/index.tsx
+10:23:56 AM [vite] (client) hmr update /src/views/manufacturing/index.tsx
+10:24:21 AM [vite] (client) hmr update /src/components/wrappers/Select.tsx
+10:24:32 AM [vite] (client) hmr update /src/views/manufacturing/index.tsx
+10:30:22 AM [vite] (client) hmr update /src/views/manufacturing/index.tsx

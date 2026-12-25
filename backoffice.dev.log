@@ -1,0 +1,55 @@
+
+> de-la-sur-backoffice@0.0.0 dev
+> vite --host 127.0.0.1 --port 5174
+
+
+  VITE v7.3.0  ready in 214 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+5:19:10 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:19:25 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:19:37 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:22:58 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:48:35 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:48:35 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:50:42 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:51:08 AM [vite] (client) hmr update /src/views/products/index.tsx
+5:51:20 AM [vite] (client) hmr update /src/views/products/index.tsx
+6:10:30 AM [vite] (client) hmr update /src/views/products/index.tsx
+6:10:41 AM [vite] (client) hmr update /src/views/products/index.tsx
+6:23:21 AM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+6:23:21 AM [vite] (client) hmr update /src/context/useAuthContext.tsx
+6:23:22 AM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx
+6:23:22 AM [vite] (client) hmr update /src/layouts/components/sidenav/components/UserProfile.tsx
+6:23:44 AM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx
+6:23:44 AM [vite] (client) hmr update /src/layouts/components/sidenav/components/UserProfile.tsx
+6:41:35 AM [vite] (client) hmr update /src/views/sign-in/index.tsx
+6:41:35 AM [vite] (client) hmr update /src/context/useAuthContext.tsx
+6:41:35 AM [vite] (client) hmr invalidate /src/context/useAuthContext.tsx Could not Fast Refresh ("useAuthContext" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+6:41:35 AM [vite] (client) hmr update /src/components/AppWrapper.tsx, /src/routes/ProtectedRoute.tsx, /src/views/sign-in/index.tsx, /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+6:41:53 AM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx
+6:41:53 AM [vite] (client) hmr update /src/layouts/components/sidenav/components/UserProfile.tsx
+6:49:19 AM [vite] (client) hmr update /src/routes/index.tsx
+6:49:19 AM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+6:49:19 AM [vite] (client) hmr invalidate /src/routes/index.tsx Could not Fast Refresh ("routes" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+6:49:19 AM [vite] (client) hmr update /src/App.tsx
+6:59:41 AM [vite] (client) hmr update /src/views/suppliers/index.tsx
+6:59:41 AM [vite] (client) hmr update /src/views/products/index.tsx
+3:53:24 PM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+3:53:24 PM [vite] (client) hmr update /src/routes/ProtectedRoute.tsx
+3:53:24 PM [vite] (client) hmr update /src/routes/index.tsx
+3:53:24 PM [vite] (client) hmr update /src/layouts/components/sidenav/components/AppMenu.tsx
+10:35:59 PM [vite] (client) hmr update /src/routes/index.tsx
+10:35:59 PM [vite] (client) hmr invalidate /src/routes/index.tsx Could not Fast Refresh ("routes" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:35:59 PM [vite] (client) hmr update /src/App.tsx
+10:36:17 PM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+10:41:44 PM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+10:42:11 PM [vite] (client) hmr update /src/layouts/components/topbar/components/UserProfile.tsx, /src/layouts/components/sidenav/components/AppMenu.tsx, /src/layouts/components/sidenav/components/UserProfile.tsx
+10:42:18 PM [vite] (client) hmr update /src/routes/index.tsx
+10:42:18 PM [vite] (client) hmr invalidate /src/routes/index.tsx Could not Fast Refresh ("routes" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:42:18 PM [vite] (client) hmr update /src/App.tsx
+12:01:26 AM [vite] (client) hmr update /src/views/dashboard/index.tsx
+12:02:43 AM [vite] (client) hmr update /src/views/dashboard/index.tsx
+12:03:11 AM [vite] (client) hmr update /src/views/dashboard/index.tsx
+9:30:43 PM [vite] vite.config.ts changed, restarting server...
+9:30:43 PM [vite] server restarted.

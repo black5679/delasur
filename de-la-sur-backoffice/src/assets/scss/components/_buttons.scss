@@ -1,0 +1,38 @@
+.btn-icon {
+  display: inline-grid;
+  width: 2.375rem;
+  height: 2.375rem;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 0;
+
+  &.btn-sm {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  svg {
+    display: block;
+    width: 1rem;
+    height: 1rem;
+  }
+}
+.btn-primary {
+  appearance: none;
+  overflow: hidden;
+  isolation: isolate;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  border: 0;
+  background-clip: border-box;
+  padding: calc(var(--ins-btn-padding-y) + var(--ins-btn-border-width)) calc(var(--ins-btn-padding-x) + var(--ins-btn-border-width));
+  background-image: none;
+  box-shadow: none !important;
+  outline: 0 !important;
+
+  &:hover, &:active, &:focus, &:focus-visible {
+    background-image: none;
+    box-shadow: none !important;
+    outline: 0 !important;
+  }
+}

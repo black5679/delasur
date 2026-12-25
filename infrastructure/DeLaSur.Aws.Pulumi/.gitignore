@@ -1,0 +1,4 @@
+bin/
+obj/
+Pulumi.*.yaml
+!Pulumi.dev.yaml.example

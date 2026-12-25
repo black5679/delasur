@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+**/secrets.json
+**/Pulumi.*.yaml
+!**/Pulumi.*.yaml.example
+**/TestResults/

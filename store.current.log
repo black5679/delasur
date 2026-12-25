@@ -1,0 +1,13 @@
+
+> de-la-sur-store@0.1.0 dev
+> vite --port 5174 --strictPort
+
+
+  VITE v7.3.6  ready in 391 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+10:02:17 AM [vite] (client) hmr update /src/App.tsx
+10:02:17 AM [vite] (client) hmr update /src/App.tsx
+10:02:17 AM [vite] (client) hmr update /src/components/CheckoutModal.tsx
+10:03:02 AM [vite] (client) hmr update /src/App.tsx
